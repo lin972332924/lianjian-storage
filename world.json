@@ -1,0 +1,288 @@
+[
+  {
+    "id": "tesla",
+    "name": "Tesla",
+    "code": "TSLA.US",
+    "country": "美国",
+    "stage": "system",
+    "product": "户用及大型储能系统",
+    "role": "Powerwall 用于住宅和小型商业设施，Megapack 服务工商业客户及公用事业项目。可比较整套系统的部署规模。",
+    "limit": "部署量是全年新增量。发电及储能分部还含太阳能产品、租赁和服务，不能直接推算储能销售额或每千瓦时售价。",
+    "grade": "B",
+    "reason": "公司单列年度储能部署量，财报将发电和储能收入合并披露。",
+    "docs": [
+      {
+        "title": "Tesla, Inc. Annual Report on Form 10-K for the Year Ended December 31, 2025",
+        "publisher": "Tesla, Inc.",
+        "date": "2026-01-29",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+        "locator": "SEC 10-K 申报日。Item 1，Energy Generation and Storage 下的 Energy Storage Products 首段",
+        "quote": "Powerwall and Megapack are our lithium-ion battery energy storage products."
+      },
+      {
+        "title": "Q4 and FY 2025 Update",
+        "publisher": "Tesla, Inc.",
+        "date": "2026-01-28",
+        "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf",
+        "locator": "第7页 Operational Summary 年度表，第8页 Energy Generation and Storage 段首",
+        "quote": "We achieved our highest quarterly energy storage deployments, driven by record Megapack deployments."
+      }
+    ],
+    "metrics": [
+      {
+        "name": "储能部署量",
+        "value": 46.7,
+        "unit": "GWh",
+        "period": "2025",
+        "scope": "自然年全球储能产品部署量，非累计在运容量。",
+        "doc": 1,
+        "raw": "46.7 GWh",
+        "locator": "第7页 Operational Summary，Storage deployed (GWh)，2025 年列"
+      },
+      {
+        "name": "储能部署量",
+        "value": 31.4,
+        "unit": "GWh",
+        "period": "2024",
+        "scope": "自然年全球储能产品部署量，非累计在运容量。",
+        "doc": 1,
+        "raw": "31.4 GWh",
+        "locator": "第7页 Operational Summary，Storage deployed (GWh)，2024 年列"
+      },
+      {
+        "name": "发电及储能分部收入",
+        "value": 12771,
+        "unit": "百万美元",
+        "period": "2025",
+        "scope": "包括发电与储能业务，未分拆储能产品收入。",
+        "doc": 0,
+        "raw": "$12,771 million",
+        "locator": "Item 8，Consolidated Statements of Operations，Revenues 下的 Energy generation and storage，2025 年列"
+      },
+      {
+        "name": "发电及储能分部收入",
+        "value": 10086,
+        "unit": "百万美元",
+        "period": "2024",
+        "scope": "包括发电与储能业务，未分拆储能产品收入。",
+        "doc": 0,
+        "raw": "$10,086 million",
+        "locator": "Item 8，Consolidated Statements of Operations，Revenues 下的 Energy generation and storage，2024 年列"
+      }
+    ]
+  },
+  {
+    "id": "fluence",
+    "name": "Fluence",
+    "code": "FLNC.US",
+    "country": "美国",
+    "stage": "system",
+    "product": "电网侧储能系统集成",
+    "role": "Gridstack Pro 面向电表前的大型储能项目，客户包括独立发电商、项目开发商和公用事业企业。",
+    "limit": "财年截至9月30日。部署量按已基本完工且未退役的项目累计，不能与 Tesla 单年新增部署量直接比较。",
+    "grade": "A",
+    "reason": "年报按收入类型单列储能产品及解决方案销售额，运营服务与数字应用收入另列。",
+    "docs": [
+      {
+        "title": "Fluence Energy, Inc. Annual Report on Form 10-K for the Fiscal Year Ended September 30, 2025",
+        "publisher": "Fluence Energy, Inc.",
+        "date": "2025-11-25",
+        "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894125000081/flnc-20250930.htm",
+        "locator": "Item 1，Gridstack Pro 产品条目。第108页附注4 Revenue from Contracts with Customers 首段及首表",
+        "quote": "Our revenue is primarily derived from sales of our energy storage products and solutions."
+      },
+      {
+        "title": "Fluence Energy, Inc. Reports 2025 Financial Results and Initiates 2026 Guidance",
+        "publisher": "Fluence Energy, Inc.",
+        "date": "2025-11-24",
+        "url": "https://ir.fluenceenergy.com/news-releases/news-release-details/fluence-energy-inc-reports-2025-financial-results-and-initiates",
+        "locator": "Key Operating Metrics (Unaudited) 中 Energy Storage Products 表及下文 Deployed 定义",
+        "quote": "Deployed represents cumulative energy storage products and solutions that have achieved substantial completion and are not decommissioned."
+      }
+    ],
+    "metrics": [
+      {
+        "name": "储能产品及解决方案收入",
+        "value": 2172360,
+        "unit": "千美元",
+        "period": "FY2025",
+        "scope": "9月末结束的财年，排除另列的服务和数字应用收入。",
+        "doc": 0,
+        "raw": "$2,172,360 thousand",
+        "locator": "第108页附注4，Revenue from sale of energy storage products and solutions，2025 财年列"
+      },
+      {
+        "name": "储能产品及解决方案收入",
+        "value": 2648013,
+        "unit": "千美元",
+        "period": "FY2024",
+        "scope": "9月末结束的财年，排除另列的服务和数字应用收入。",
+        "doc": 0,
+        "raw": "$2,648,013 thousand",
+        "locator": "第108页附注4，Revenue from sale of energy storage products and solutions，2024 财年列"
+      },
+      {
+        "name": "期末累计部署容量",
+        "value": 17.8,
+        "unit": "GWh",
+        "period": "FY2025",
+        "scope": "截至财年末已基本完工且未退役的储能项目，未经审计。",
+        "doc": 1,
+        "raw": "17.8 GWh",
+        "locator": "Key Operating Metrics，Energy Storage Products 下的 Deployed (GWh)，2025 财年列"
+      },
+      {
+        "name": "期末累计部署容量",
+        "value": 12.8,
+        "unit": "GWh",
+        "period": "FY2024",
+        "scope": "截至财年末已基本完工且未退役的储能项目，未经审计。",
+        "doc": 1,
+        "raw": "12.8 GWh",
+        "locator": "Key Operating Metrics，Energy Storage Products 下的 Deployed (GWh)，2024 财年列"
+      }
+    ]
+  },
+  {
+    "id": "lg",
+    "name": "LG Energy Solution",
+    "code": "373220.KS",
+    "country": "韩国",
+    "stage": "cell",
+    "product": "磷酸铁锂储能电芯",
+    "role": "公司在北美生产储能用磷酸铁锂电池。美国兰辛工厂的储能电芯由旗下 Vertech 集成为完整系统。",
+    "limit": "订单余额不代表已交付容量或收入。集团营收还包括电动车等业务。兰辛工厂于2026年投产，仅用于核实电芯环节。",
+    "grade": "B",
+    "reason": "业绩公告确认储能电池已投产并披露储能订单余额，未单列储能电芯收入。",
+    "docs": [
+      {
+        "title": "LG Energy Solution Releases 2025 Financial Results",
+        "publisher": "LG Energy Solution",
+        "date": "2026-01-29",
+        "url": "https://news.lgensol.com/company-news/press-releases/4550/",
+        "locator": "正文 For the full year 段及 2026 Key Business Initiatives 之前的 ESS 产能与订单段",
+        "quote": "It also enhanced its production competitiveness through system integration (SI) capabilities, all of which contributed to 140GWh ESS order backlog."
+      },
+      {
+        "title": "LG Energy Solution Releases 2024 Financial Results",
+        "publisher": "LG Energy Solution",
+        "date": "2025-01-24",
+        "url": "https://news.lgensol.com/company-news/press-releases/3587/",
+        "locator": "正文 For the full year 开头的全年业绩段",
+        "quote": "For the full year, the company reported KRW 25.6 trillion in consolidated revenue"
+      },
+      {
+        "title": "LG Energy Solution Announces Start of Production at All-New Lansing Battery Plant",
+        "publisher": "LG Energy Solution",
+        "date": "2026-08-19",
+        "url": "https://news.lgensol.com/company-news/press-releases/5163/",
+        "locator": "官网标题下发布日期为8月19日，正文兰辛当地电头为8月18日。The facility produces 段",
+        "quote": "The facility produces lithium-iron phosphate (LFP) battery cells for ESS."
+      }
+    ],
+    "metrics": [
+      {
+        "name": "储能在手订单",
+        "value": 140,
+        "unit": "GWh",
+        "period": "2025",
+        "scope": "2025年度业绩公告披露的 ESS 订单余额，含系统集成业务贡献，未披露实际交付进度。",
+        "doc": 0,
+        "raw": "140GWh",
+        "locator": "年度经营回顾中 140GWh ESS order backlog 所在段"
+      },
+      {
+        "name": "集团合并收入",
+        "value": 23.7,
+        "unit": "万亿韩元",
+        "period": "2025",
+        "scope": "集团全部业务，按业绩公告披露精度保留一位小数。",
+        "doc": 0,
+        "raw": "KRW 23.7 trillion",
+        "locator": "正文 For the full year 段，consolidated revenue"
+      },
+      {
+        "name": "集团合并收入",
+        "value": 25.6,
+        "unit": "万亿韩元",
+        "period": "2024",
+        "scope": "集团全部业务，按业绩公告披露精度保留一位小数。",
+        "doc": 1,
+        "raw": "KRW 25.6 trillion",
+        "locator": "正文 For the full year 段，consolidated revenue"
+      }
+    ]
+  },
+  {
+    "id": "sma",
+    "name": "SMA Solar",
+    "code": "S92.DE",
+    "country": "德国",
+    "stage": "pcs",
+    "product": "大型储能变流器",
+    "role": "Sunny Central Storage UP 系列电池逆变器用于大型储能项目。2025 年推出的 UP-S 型号支持构网功能。",
+    "limit": "大型项目分部同时覆盖光伏、储能、氢能和电网稳定项目。其外部收入无法分拆为储能变流器销售额。",
+    "grade": "B",
+    "reason": "年报明确列出储能变流器及其所属业务分部，收入按多类项目合计披露。",
+    "docs": [
+      {
+        "title": "Annual Report 2025 – SMA Solar Technology AG",
+        "publisher": "SMA Solar Technology AG",
+        "date": "2026-03-26",
+        "url": "https://www.sma.de/fileadmin/content/global/Investor_Relations/Documents/Publications/Finanzberichte/2025/Annual-Financial-Report-SMA-Group-2025.pdf",
+        "locator": "PDF 第20页 Large Scale & Project Solutions 业务介绍，第36页同分部销售及盈利分析",
+        "quote": "Battery inverters from the Sunny Central Storage UP product line are utilized for storage projects"
+      },
+      {
+        "title": "SMA Group: Business development in 2025 defined by challenging market environment and one-time items from the restructuring and transformation program",
+        "publisher": "SMA Solar Technology AG",
+        "date": "2026-03-26",
+        "url": "https://www.sma.de/fileadmin/content/global/Press/Documents/News/0_2026/260326/20260326-PR-SMA-Figures-2025-Guidance-2026.pdf",
+        "locator": "首段为全年集团收入，Large Scale & Project Solutions still on course for growth 段为分部收入，文末确认年报发布日期",
+        "quote": "SMA published its audited Consolidated Financial Statements and the Annual Report for 2025 today."
+      }
+    ],
+    "metrics": [
+      {
+        "name": "大型项目分部对外收入",
+        "value": 1268.8,
+        "unit": "百万欧元",
+        "period": "2025",
+        "scope": "Large Scale & Project Solutions 分部全部对外销售，涵盖光伏、储能及氢能项目。",
+        "doc": 0,
+        "raw": "€1,268.8 million",
+        "locator": "PDF 第197页 Large Scale & Project Solutions 行，Total sales，2025 年列"
+      },
+      {
+        "name": "大型项目分部对外收入",
+        "value": 1175.8,
+        "unit": "百万欧元",
+        "period": "2024",
+        "scope": "Large Scale & Project Solutions 分部全部对外销售，涵盖光伏、储能及氢能项目。",
+        "doc": 0,
+        "raw": "€1,175.8 million",
+        "locator": "PDF 第197页 Large Scale & Project Solutions 行，Total sales，2024 年列"
+      },
+      {
+        "name": "集团收入",
+        "value": 1516,
+        "unit": "百万欧元",
+        "period": "2025",
+        "scope": "集团全部业务收入，包含家庭与工商业解决方案。",
+        "doc": 1,
+        "raw": "€1,516.0 million",
+        "locator": "第1页 Group revenue 摘要及正文首段"
+      },
+      {
+        "name": "集团收入",
+        "value": 1530,
+        "unit": "百万欧元",
+        "period": "2024",
+        "scope": "集团全部业务。业绩新闻稿列为1,530.0，年报 PDF 第197页 Continuing operations 列为1,529.9，差异原因未核实。",
+        "doc": 1,
+        "raw": "€1,530.0 million",
+        "locator": "第1页 Group revenue 摘要及正文首段括号内上年值"
+      }
+    ]
+  }
+]

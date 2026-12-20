@@ -1,0 +1,14 @@
+{
+  "name": "lianjian-storage",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node serve.mjs",
+    "test": "node --test",
+    "check": "node build.mjs --check && node proof.mjs --check && node assess.mjs --check && node fresh.mjs && node --test",
+    "browser": "node browser.cjs"
+  }
+}

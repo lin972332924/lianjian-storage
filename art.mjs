@@ -1,0 +1,15 @@
+// Four schematic product illustrations, all drawn in SVG in the same projection.
+const box=(x,y,w,h,d,col='#c0ddda',side='#7da5a1',top='#effff7')=>`<g transform="translate(${x},${y})"><path fill="${col}" d="M0 0l${w} ${w*.28}v${h}l-${w} -${w*.28}Z"/><path fill="${side}" d="M${w} ${w*.28}l${d} -${d*.48}v${h}l-${d} ${d*.48}Z"/><path fill="${top}" d="M0 0l${d} -${d*.48}l${w} ${w*.28}l-${d} ${d*.48}Z"/></g>`
+const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+function art(id){
+ if(id==='lithium'){
+ const stone=(x,y,z,c1,c2,c3)=>`<g transform="translate(${x} ${y}) scale(${z})"><path fill="${c2}" d="M0 0L-13 -14L-11 -41L-3 -54L9 -45L15 -11Z"/><path fill="${c1}" d="M0 0L-3 -33L-11 -41L-13 -14Z"/><path fill="${c3}" d="M0 0L-3 -33L9 -45L15 -11Z"/><path fill="#e0fff4" d="M-11 -41L-3 -54L-3 -33Z"/><path stroke="#e3ffef" fill="none" stroke-width=".8" d="M0 0L-3 -33L9 -45"/></g>`
+ const mint=['#b4eee2','#88d8c7','#45a995'],silver=['#c3ddde','#e0f4ee','#689993']
+ return `<g transform="translate(3 1)">${box(30,78,56,7,35,'#426968','#244d4b','#72948f')}${stone(66,76,1.24,...silver)}${stone(84,79,.84,...mint)}${stone(48,79,.87,...mint)}${stone(62,90,.61,...mint)}${stone(95,88,.45,...silver)}${stone(41,88,.4,...silver)}${stone(79,91,.36,...silver)}</g>`
+ }
+ if(id==='cell')return repeat(4,i=>`<g transform="translate(${16+i*17},${20+i*5})">${box(3,12,15,52,36,'#3da896','#83d4c5','#edfff6')}${box(3,12,15,4,36,'#b2d7d0','#a8c7c3','#eafff7')}${box(11,9,6,3,7,'#244f50','#294348','#2a5961')}${box(30,0,6,3,7,'#da8746','#be6d41','#fbaa65')}<path stroke="#a3f5df" d="M6 20v39"/><path stroke="#20565a" d="M10 20v39" opacity=".4"/></g>`)
+ if(id==='pcs')return repeat(2,i=>`<g transform="translate(${24+i*36},${22+i*10})">${box(0,1,34,59,23)}${box(0,57,34,6,23,'#33585c','#163e44','#497073')}<g transform="skewY(15.64)"><rect x="3" y="5" width="28" height="49" fill="#eff7ed"/><rect x="6" y="9" width="21" height="9" rx="1" fill="#183f43"/><rect x="8" y="11" width="9" height="4" fill="#62d5ad"/><rect x="25" y="26" width="2" height="8" fill="#1e474b"/>${repeat(6,j=>`<path stroke="#578481" d="M7 ${39+2*j}h19"/>`)}<path fill="#eebc4e" d="M13 32l4 -8l4 8Z"/></g>${repeat(5,j=>`<path stroke="#416e70" d="M38 ${20+3*j}l15 -7"/>`)}</g>`)
+ return `<g transform="translate(-1,1)">${box(8,38,88,43,36,'#e8f7f0','#94bdb7','#fcfff5')}${box(8,78,88,5,36,'#366966','#245553','#335d61')}<g transform="translate(8 38) skewY(15.64)">${repeat(6,i=>`<rect x="${3+i*14}" y="3" width="12" height="34" fill="#cce4df" stroke="#91b5b1" stroke-width=".65"/><path stroke="#577f79" d="M${12+i*14} 18v5"/>${repeat(4,k=>`<path stroke="#6a938d" stroke-width=".85" d="M${5+i*14} ${6+2*k}h8"/>`)}`)}<rect x="0" y="36" width="88" height="4" fill="#12aa89"/></g>${repeat(8,i=>`<path stroke="#e2eee8" d="M${14+i*10} ${37+i*2.8}l28 -13"/>`)}${repeat(8,i=>`<path stroke="#416965" stroke-width="2" d="M101 ${66+i*4}l26 -12"/>`)}</g>`
+}
+export function draw(id){return `<svg aria-hidden="true" viewBox="0 0 142 121"><ellipse cx="71" cy="92" rx="56" ry="18" fill="#092b31" opacity=".55"/>${art(id)}</svg>`}
+

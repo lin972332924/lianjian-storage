@@ -1,0 +1,164 @@
+[
+  {
+    "id": "gan",
+    "name": "赣锋锂业",
+    "code": "002460.SZ",
+    "country": "中国",
+    "stage": "lithium",
+    "product": "电池级碳酸锂、氢氧化锂",
+    "role": "向正极材料厂和电池厂供应锂化合物。年报将储能列入锂化合物用途，集团也生产储能电池。",
+    "limit": "锂系列产品覆盖多种终端。动力和储能电池合并披露，不能从任一口径拆出固定式储能收入。",
+    "grade": "B",
+    "reason": "年报第49页披露动力与储能电池合计销量及收入。锂材料销量另按碳酸锂当量统计。",
+    "docs": [
+      {
+        "title": "江西赣锋锂业集团股份有限公司2025年年度报告",
+        "publisher": "江西赣锋锂业集团股份有限公司",
+        "date": "2026-03-31",
+        "url": "https://static.cninfo.com.cn/finalpage/2026-03-31/1225059953.PDF",
+        "locator": "第17页“锂化合物”段及第49页产品产销表“锂电池系列-动力储能产品”行",
+        "quote": "广泛应用于电动汽车、储能、便携式电子设备"
+      }
+    ],
+    "metrics": [
+      {
+        "name": "锂系列产品营业收入",
+        "value": 128.7640359523,
+        "unit": "亿元",
+        "period": "2025",
+        "scope": "合并报表分产品口径，覆盖所有用途。人民币元除以一亿。",
+        "doc": 0,
+        "raw": "12,876,403,595.23 元",
+        "locator": "第47–48页“营业收入构成”分产品下“锂系列产品”行，2025年列"
+      },
+      {
+        "name": "锂系列产品营业收入",
+        "value": 120.1658587647,
+        "unit": "亿元",
+        "period": "2024",
+        "scope": "合并报表分产品口径，覆盖所有用途。人民币元除以一亿。",
+        "doc": 0,
+        "raw": "12,016,585,876.47 元",
+        "locator": "第47–48页“营业收入构成”分产品下“锂系列产品”行，2024年列"
+      },
+      {
+        "name": "锂系列产品销量",
+        "value": 184829.48,
+        "unit": "吨 LCE",
+        "period": "2025",
+        "scope": "基础化学材料销售量，按碳酸锂当量折算，含非储能用途。",
+        "doc": 0,
+        "raw": "184,829.48 吨 LCE",
+        "locator": "第49页（3）实物产销表“基础化学材料”销售量行，2025年列"
+      },
+      {
+        "name": "锂系列产品销量",
+        "value": 129728.35,
+        "unit": "吨 LCE",
+        "period": "2024",
+        "scope": "基础化学材料销售量，按碳酸锂当量折算，含非储能用途。",
+        "doc": 0,
+        "raw": "129,728.35 吨 LCE",
+        "locator": "第49页（3）实物产销表“基础化学材料”销售量行，2024年列"
+      }
+    ]
+  },
+  {
+    "id": "alb",
+    "name": "Albemarle（雅保）",
+    "code": "ALB.NYSE",
+    "country": "美国",
+    "stage": "lithium",
+    "product": "碳酸锂、氢氧化锂、氯化锂",
+    "role": "生产基础锂化合物。可持续发展报告将动力电池和固定式储能电池列为销售去向。",
+    "limit": "Energy Storage 分部还涉及电动汽车、消费电子及工业用途。分部净销售额不能直接计作固定式储能收入。",
+    "grade": "B",
+    "reason": "公司披露对动力和固定式储能电池的合并销售情况，未单列固定式储能金额。",
+    "docs": [
+      {
+        "title": "Albemarle Corporation 2025 Form 10-K",
+        "publisher": "Albemarle Corporation",
+        "date": "2026-02-11",
+        "url": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000018/alb-20251231.htm",
+        "locator": "第3页 Item 1 · Energy Storage Segment 首段，第67页 Item 7 · Energy Storage 表",
+        "quote": "basic lithium compounds, including lithium carbonate, lithium hydroxide, and lithium chloride"
+      },
+      {
+        "title": "Albemarle 2025 Sustainability Report",
+        "publisher": "Albemarle Corporation",
+        "date": "2026-06-03",
+        "url": "https://www.albemarle.com/sites/default/files/2026-06/albemarle-sustainability-report-2025-final.pdf",
+        "locator": "第20页 2025 Business Alignment Highlight，发布日期见第65页 GRI 2-3",
+        "quote": "sales into batteries that are used for mobility and stationary storage"
+      }
+    ],
+    "metrics": [
+      {
+        "name": "Energy Storage 分部净销售额",
+        "value": 2710.035,
+        "unit": "百万美元",
+        "period": "2025",
+        "scope": "锂业务分部的多用途净销售额，原表千美元除以一千。",
+        "doc": 0,
+        "raw": "2,710,035 千美元",
+        "locator": "第67页 Item 7 · Energy Storage 表 Net sales 行，2025年列"
+      },
+      {
+        "name": "Energy Storage 分部净销售额",
+        "value": 3015.121,
+        "unit": "百万美元",
+        "period": "2024",
+        "scope": "锂业务分部的多用途净销售额，原表千美元除以一千。",
+        "doc": 0,
+        "raw": "3,015,121 千美元",
+        "locator": "第67页 Item 7 · Energy Storage 表 Net sales 行，2024年列"
+      }
+    ]
+  },
+  {
+    "id": "ford",
+    "name": "福特汽车",
+    "code": "F.NYSE",
+    "country": "美国",
+    "stage": "system",
+    "product": "磷酸铁锂储能系统（规划）",
+    "role": "福特拟利用美国工厂生产电池储能系统，面向能源基础设施与数据中心。",
+    "limit": "仅评估2025年12月15日公告。规划产能不能用于计算已交付规模，也不能据此判断后续进展。",
+    "grade": "D",
+    "reason": "公司计划于2027年开始出货。该公告未披露已交付的系统或已实现的储能收入。",
+    "docs": [
+      {
+        "title": "Ford Follows Customers to Drive Profitable Growth",
+        "publisher": "Ford Motor Company",
+        "date": "2025-12-15",
+        "url": "https://s205.q4cdn.com/882619693/files/doc_news/2025/Dec/15/Ford-Follows-Customers-to-Drive-Profitable-Growth.pdf",
+        "locator": "第1页摘要第3条 Launches battery energy storage business",
+        "quote": "Ford plans to begin shipping BESS systems in 2027 with 20 GWh of annual capacity"
+      }
+    ],
+    "metrics": []
+  },
+  {
+    "id": "lijia",
+    "name": "力佳科技",
+    "code": "920237.BJ",
+    "country": "中国",
+    "stage": "cell",
+    "product": "锂微型电源",
+    "role": "作为电芯环节的相邻产品样本，用于检验仅凭锂电池关键词能否认定固定式储能业务。",
+    "limit": "结论仅覆盖所引2025年度审计报告。未见直接证据不能解读为公司储能收入为零。",
+    "grade": "E",
+    "reason": "财务报表附注确认锂微型电源产销，未指明其用于固定式电化学储能，也未列示相关项目或交付。",
+    "docs": [
+      {
+        "title": "力佳电源科技（湖北）股份有限公司2025年度审计报告",
+        "publisher": "力佳电源科技（湖北）股份有限公司",
+        "date": "2026-04-21",
+        "url": "https://www.bse.cn/disclosure/2026/2026-04-21/8f80463425e045caabfcd953bdfc2603.pdf",
+        "locator": "PDF第80页，财务报表附注第75页，第36项（3）“履约义务的说明”",
+        "quote": "本集团业务类型主要为锂微型电源的生产销售"
+      }
+    ],
+    "metrics": []
+  }
+]

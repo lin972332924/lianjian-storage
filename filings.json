@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-20T22:32:25.339Z",
+  "items": [
+    {
+      "id": "fluence",
+      "date": "2025-11-25",
+      "form": "10-K",
+      "accession": "0001868941-25-000081",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868941/000186894125000081/flnc-20250930.htm",
+      "title": "Fluence Energy, Inc. · 10-K · 2025-11-25"
+    },
+    {
+      "id": "alb",
+      "date": "2025-11-05",
+      "form": "10-Q",
+      "accession": "0000915913-25-000162",
+      "url": "https://www.sec.gov/Archives/edgar/data/915913/000091591325000162/alb-20250930.htm",
+      "title": "Albemarle Corporation · 10-Q · 2025-11-05"
+    },
+    {
+      "id": "tesla",
+      "date": "2025-10-23",
+      "form": "10-Q",
+      "accession": "0001628280-25-045968",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828025045968/tsla-20250930.htm",
+      "title": "Tesla, Inc. · 10-Q · 2025-10-23"
+    }
+  ]
+}

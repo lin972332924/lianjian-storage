@@ -1,0 +1,36 @@
+[
+  {
+    "id": "byd",
+    "name": "比亚迪",
+    "code": "01211.HK",
+    "country": "中国",
+    "stage": "system",
+    "product": "浩瀚储能系统",
+    "role": "研究对象限定为新一代浩瀚系统。年报披露了产品发布与单元容量，覆盖电池、变流与能量管理的集成环节。",
+    "limit": "同一报告第 44 页披露集团储能系统出货量超过 60 GWh，包含多款产品。集团层面可确认出货，不能将总量归给浩瀚。",
+    "grade": "C",
+    "reason": "锁定浩瀚单品。已发布产品和规格，所引段落未单列该型号的交付量或确认收入。",
+    "docs": [
+      {
+        "title": "2025 Annual Results Announcement",
+        "publisher": "比亚迪股份有限公司",
+        "date": "2026-03-27",
+        "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2026/0327/2026032702644.pdf",
+        "locator": "年报正文第 44–45 页，二次充电电池领域，检索 Haohan",
+        "quote": "the Group launched a new generation of “Haohan” energy storage system"
+      }
+    ],
+    "metrics": [
+      {
+        "name": "浩瀚最小单元容量",
+        "value": 14.5,
+        "unit": "MWh",
+        "period": "2025",
+        "scope": "浩瀚系统单元产品规格，不能推算出货量、装机量或已确认收入。",
+        "doc": 0,
+        "raw": "14.5MWh",
+        "locator": "年报第 45 页，minimum unit capacity"
+      }
+    ]
+  }
+]
